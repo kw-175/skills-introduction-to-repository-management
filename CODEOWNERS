@@ -1,0 +1,7 @@
+# Core functionality
+/src/app.py @kw-175
+/src/backend/database.py @kw-175
+/src/backend/routers/auth.py @kw-175
+
+# Frontend
+/src/static/ @kw-175
